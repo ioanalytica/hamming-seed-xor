@@ -1,0 +1,8 @@
+.*
+!.gitignore
+!.gitmodules
+*.retry
+__pycache__
+qr-*.png
+hamming-seed-xor
+

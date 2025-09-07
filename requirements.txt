@@ -1,0 +1,5 @@
+mnemonic==0.20
+qrcode==7.4.2
+Pillow>=10.0.0
+pyzbar==0.1.9
+typer
